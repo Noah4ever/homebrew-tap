@@ -2,7 +2,7 @@ class SshconfigLint < Formula
   desc "Linter for OpenSSH client config files"
   homepage "https://github.com/Noah4ever/sshconfig-lint"
   license "MIT"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.arm?
