@@ -7,20 +7,20 @@ class SshconfigLint < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Noah4ever/sshconfig-lint/releases/download/v#{version}/sshconfig-lint-macos-arm64.tar.gz"
-      sha256 "fbf8dce82ccfb4fbf2e99d291a596d67f85a06d0fd015f28a820e06dcd3109d3""
+      sha256 "fbf8dce82ccfb4fbf2e99d291a596d67f85a06d0fd015f28a820e06dcd3109d3"
     else
       url "https://github.com/Noah4ever/sshconfig-lint/releases/download/v#{version}/sshconfig-lint-macos-x86_64.tar.gz"
-      sha256 "c3f4574592dd8a558d5b10b738816dc7bbbc354bc14d8e214297a9d5af33ba21""
+      sha256 "c3f4574592dd8a558d5b10b738816dc7bbbc354bc14d8e214297a9d5af33ba21"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/Noah4ever/sshconfig-lint/releases/download/v#{version}/sshconfig-lint-linux-arm64.tar.gz"
-      sha256 "ccaa5781db1c300c17056ad19bc412a5cfc8b63b26f55905e47e7e42e824e329""
+      sha256 "ccaa5781db1c300c17056ad19bc412a5cfc8b63b26f55905e47e7e42e824e329"
     else
       url "https://github.com/Noah4ever/sshconfig-lint/releases/download/v#{version}/sshconfig-lint-linux-x86_64.tar.gz"
-      sha256 "0405e838a30edda52f258782d6130cdd0ad270252092499b4191da7579f5d3b1""
+      sha256 "0405e838a30edda52f258782d6130cdd0ad270252092499b4191da7579f5d3b1"
     end
   end
 
