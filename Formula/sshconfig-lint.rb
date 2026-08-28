@@ -1,8 +1,8 @@
 class SshconfigLint < Formula
   desc "Linter for OpenSSH client config files"
   homepage "https://github.com/Noah4ever/sshconfig-lint"
-  license "MIT"
   version "0.5.0"
+  license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
@@ -25,19 +25,14 @@ class SshconfigLint < Formula
   end
 
   def install
-    if OS.mac?
-      if Hardware::CPU.arm?
-        bin.install "sshconfig-lint-macos-arm64" => "sshconfig-lint"
-      else
-        bin.install "sshconfig-lint-macos-x86_64" => "sshconfig-lint"
-      end
+    executable = if OS.mac?
+      Hardware::CPU.arm? ? "sshconfig-lint-macos-arm64" : "sshconfig-lint-macos-x86_64"
+    elsif Hardware::CPU.arm?
+      "sshconfig-lint-linux-arm64"
     else
-      if Hardware::CPU.arm?
-        bin.install "sshconfig-lint-linux-arm64" => "sshconfig-lint"
-      else
-        bin.install "sshconfig-lint-linux-x86_64" => "sshconfig-lint"
-      end
+      "sshconfig-lint-linux-x86_64"
     end
+    bin.install executable => "sshconfig-lint"
   end
 
   test do
